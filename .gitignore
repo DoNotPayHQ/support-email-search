@@ -23,3 +23,9 @@ staging.crt
 staging.key
 package-lock.json
 yarn-error.log
+
+# Keep legacy ticket data and local exports out of future commits.
+/emails2023.txt
+/sample.json
+/ks.json
+/logs/
