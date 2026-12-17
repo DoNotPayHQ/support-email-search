@@ -1,6 +1,8 @@
-# Support Email Search
+# Support Email Search (deprecated)
 
-This repository is retired. The Agents Portal removed the Support Email Search page and its API client. This branch contains no server, build, or deployment target.
+**Deprecated.** Keep this repository for historical reference only. Do not deploy this service or build new integrations against it.
+
+The Agents Portal removed the Support Email Search page and its API client. This branch contains no server, build, or deployment target.
 
 The former service searched a historical ticket export through `GET /v1/search` and `GET /v1/search/details`. Support Chat uses a separate service.
 
